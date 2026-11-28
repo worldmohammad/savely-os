@@ -20,51 +20,15 @@
 
 
 
-<p>
-
-  <a href="https://worldmohammad.github.io/savely-os/">🌐 Website &amp; Demo</a>
-
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-
-  <a href="https://github.com/worldmohammad/savely-os/releases/latest">⬇️ Download for Windows</a>
-
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-
-  <a href="#-self-hosted-web-edition">🖥️ Self-Hosted Web Edition</a>
-
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-
-  <a href="#-editions-comparison">⚖️ Compare Editions</a>
-
-</p>
+<p><a href="https://worldmohammad.github.io/savely-os/">🌐 Website &amp; Demo</a> &nbsp;•&nbsp; <a href="https://github.com/worldmohammad/savely-os/releases/latest">⬇️ Download for Windows</a> &nbsp;•&nbsp; <a href="https://digitalyar.company/product/savely-personal-information-management-system/">🖥️ Self-Hosted Web Edition</a> &nbsp;•&nbsp; <a href="#-editions-comparison">⚖️ Compare Editions</a></p>
 
 
 
-<p>
-
-  <img src="https://img.shields.io/github/v/release/worldmohammad/savely-os?style=for-the-badge&color=orange&label=Release" alt="Release">
-
-  <img src="https://img.shields.io/badge/Desktop-Windows%2010%2F11-blue?style=for-the-badge&logo=windows" alt="Platform">
-
-  <img src="https://img.shields.io/badge/Server-Node.js%20%2B%20SQLite-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Self-Hosted">
-
-  <img src="https://img.shields.io/github/license/worldmohammad/savely-os?style=for-the-badge&color=green" alt="License">
-
-  <img src="https://img.shields.io/badge/Privacy-100%25%20Owned-success?style=for-the-badge&logo=shield" alt="Privacy">
-
-</p>
+<p><img src="https://img.shields.io/github/v/release/worldmohammad/savely-os?style=for-the-badge&color=orange&label=Release" alt="Release"> <img src="https://img.shields.io/badge/Desktop-Windows%2010%2F11-blue?style=for-the-badge&logo=windows" alt="Platform"> <img src="https://img.shields.io/badge/Server-Node.js%20%2B%20SQLite-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Self-Hosted"> <img src="https://img.shields.io/github/license/worldmohammad/savely-os?style=for-the-badge&color=green" alt="License"> <img src="https://img.shields.io/badge/Privacy-100%25%20Owned-success?style=for-the-badge&logo=shield" alt="Privacy"></p>
 
 
 
-<img
-
-  src="./screenshots/savely-dashboard.PNG"
-
-  alt="Savely OS Dashboard"
-
-  width="100%"
-
->
+<img src="./screenshots/savely-dashboard.PNG" alt="Savely OS Dashboard" width="100%">
 
 
 
@@ -100,13 +64,27 @@ Choose how you want to run it:
 
 
 
-- 🔒 **100% Data Ownership & Zero Tracking** — No third-party clouds, no telemetry, no analytics, and zero domain leaks.
+- 🔒 **100% Data Ownership & Zero Tracking**  
 
-- 💸 **No Monthly Subscriptions** — Free offline Windows app, or a one-time lifetime license for the Self-Hosted Web Edition.
+  No third-party clouds, no telemetry, no analytics, and zero domain leaks.
 
-- ⚡ **Fast & Lightweight** — Portable `.exe` on Windows; Zero-BLOB disk storage + SQLite on the Web Edition.
 
-- 🌍 **Multilingual & Multi-Calendar** — Native LTR/RTL support (English, Persian, Arabic, Spanish) with Gregorian, Jalali (Persian), and Hijri (Islamic) calendars.
+
+- 💸 **No Monthly Subscriptions**  
+
+  Free offline Windows app, or a one-time lifetime license for the Self-Hosted Web Edition.
+
+
+
+- ⚡ **Fast & Lightweight**  
+
+  Portable `.exe` on Windows; Zero-BLOB disk storage + SQLite on the Web Edition.
+
+
+
+- 🌍 **Multilingual & Multi-Calendar**  
+
+  Native LTR/RTL support (English, Persian, Arabic, Spanish) with Gregorian, Jalali (Persian), and Hijri (Islamic) calendars.
 
 
 
@@ -160,11 +138,11 @@ Choose how you want to run it:
 
 
 
-## 🖥️ Self-Hosted Web Edition
+## 🖥️ Self-Hosted Web Edition (Full 18-Module Personal OS)
 
 
 
-Need multi-device access, server-side power, and advanced privacy? The **Self-Hosted Web Edition** unlocks the complete **18-module ecosystem** on your own **Node.js + SQLite** server:
+Need multi-device access, server-side power, and advanced privacy? The **Self-Hosted Web Edition** unlocks the complete ecosystem on your own **Node.js + SQLite** server:
 
 
 
@@ -186,7 +164,7 @@ Need multi-device access, server-side power, and advanced privacy? The **Self-Ho
 
 
 
-👉 **[Explore & Get the Self-Hosted Web Edition](https://digitalyar.company/)**
+👉 **[Explore & Get the Self-Hosted Web Edition](https://digitalyar.company/product/savely-personal-information-management-system/)**
 
 
 
@@ -268,6 +246,8 @@ Need multi-device access, server-side power, and advanced privacy? The **Self-Ho
 
 - 🌐 **Website:** [digitalyar.company](https://digitalyar.company/)
 
+- 🖥️ **Self-Hosted Edition:** [Savely Personal Information Management System](https://digitalyar.company/product/savely-personal-information-management-system/)
+
 - 📧 **Email:** info@digitalyar.company
 
 - 🐙 **GitHub:** [@worldmohammad](https://github.com/worldmohammad)
@@ -276,6 +256,6 @@ Need multi-device access, server-side power, and advanced privacy? The **Self-Ho
 
 <div align="center">
 
-  <small>© 2026 Savely OS — DigitalYar Team</small>
+  <small>© 2026 Savely OS — Developed by DigitalYar</small>
 
 </div>
