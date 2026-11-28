@@ -10,13 +10,7 @@
 
 
 
-<p>
-
-  <strong>Your Personal Digital OS. Private, All-in-One, and Owned Forever.</strong><br>
-
-  <em>Available as a 100% Offline Windows App &amp; a Full 18-Module Self-Hosted Web Server.</em>
-
-</p>
+<p><strong>Your Personal Digital OS. Secure, Private, and All-in-One.</strong><br><em>Available as a 100% Offline Windows App &amp; a Full 18-Module Self-Hosted Web Server.</em></p>
 
 
 
@@ -24,7 +18,7 @@
 
 
 
-<p><img src="https://img.shields.io/github/v/release/worldmohammad/savely-os?style=for-the-badge&color=orange&label=Release" alt="Release"> <img src="https://img.shields.io/badge/Desktop-Windows%2010%2F11-blue?style=for-the-badge&logo=windows" alt="Platform"> <img src="https://img.shields.io/badge/Server-Node.js%20%2B%20SQLite-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Self-Hosted"> <img src="https://img.shields.io/github/license/worldmohammad/savely-os?style=for-the-badge&color=green" alt="License"> <img src="https://img.shields.io/badge/Privacy-100%25%20Owned-success?style=for-the-badge&logo=shield" alt="Privacy"></p>
+<p><img src="https://img.shields.io/github/v/release/worldmohammad/savely-os?style=for-the-badge&color=orange&label=Version" alt="Release"> <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Node.js%20Web-blue?style=for-the-badge" alt="Platform"> <img src="https://img.shields.io/github/license/worldmohammad/savely-os?style=for-the-badge&color=green" alt="License"> <img src="https://img.shields.io/badge/Privacy-100%25%20Owned-success?style=for-the-badge" alt="Privacy"></p>
 
 
 
@@ -44,11 +38,13 @@
 
 
 
-**Savely OS** is a unified Personal Information Management System (PIMS) that replaces scattered cloud subscriptions—like **Notion, Todoist, 1Password, Trello, Calendly, Gmail archives, and Pocket**—with one private, cohesive workspace you own forever.
+**Savely OS** is a unified Personal Information Management System (PIMS) that replaces scattered cloud subscriptions—like **Notion, Todoist, 1Password, Trello, Calendly, Gmail archives, CamScanner, and Pocket**—with one private, cohesive workspace you own forever.
 
 
 
 Choose how you want to run it:
+
+
 
 - **Free Windows Edition:** A standalone, **100% offline** desktop app with core personal modules. Your finances, journals, and passwords never leave your PC.
 
@@ -176,29 +172,137 @@ Need multi-device access, server-side power, and advanced privacy? The **Self-Ho
 
 
 
-| Capability | Windows Edition (Free) | Self-Hosted Web Edition |
+<table width="100%">
 
-| :--- | :---: | :---: |
+  <thead>
 
-| **Core Personal Modules (14 Modules)** | ✅ | ✅ |
+    <tr>
 
-| **100% Offline Local Desktop App** | ✅ | — |
+      <th align="left" width="54%">Capability / Module</th>
 
-| **Multi-Device Browser & Mobile Access (Node.js + SQLite)** | — | ✅ |
+      <th align="center" width="23%">Windows Edition<br><sub>Free &amp; 100% Offline</sub></th>
 
-| **44-Template Document Vault, Camera PDF Scanner & TOTP 2FA** | Password Vault | ✅ Full Vault + Scanner |
+      <th align="center" width="23%">Self-Hosted Web Edition<br><sub>Node.js + SQLite Server</sub></th>
 
-| **Email Client (IMAP/SMTP) & Gmail Takeout (`.mbox`) Import** | — | ✅ |
+    </tr>
 
-| **Project Management (Kanban, WBS, Gantt, EVM, Jira/Trello Import)** | — | ✅ |
+  </thead>
 
-| **Private File Manager (Zero-BLOB) & Branded URL Shortener** | — | ✅ |
+  <tbody>
 
-| **Online Meeting Booking (Calendly Alt) & Special Days Tab** | — | ✅ |
+    <tr>
 
-| **Global Notification Center, Smart Math Notes & IF/THEN Rules** | — | ✅ |
+      <td><strong>Core Personal Modules</strong> (14 Modules: Notes, Tasks, Finance, Health, Journal, Goals, CRM, Calendar, Bookmarks, Weather, Focus, Clipboard, Graph, Vault)</td>
 
-| **2FA Login, JWT Session Revocation, Offline Key & Dual Backups** | Local Offline | ✅ |
+      <td align="center">✅ Included</td>
+
+      <td align="center">✅ Included</td>
+
+    </tr>
+
+    <tr>
+
+      <td><strong>100% Offline Local Desktop App</strong> (Windows 10/11)</td>
+
+      <td align="center">✅</td>
+
+      <td align="center">—</td>
+
+    </tr>
+
+    <tr>
+
+      <td><strong>Multi-Device Browser &amp; Mobile Access</strong> (Your Own Server)</td>
+
+      <td align="center">—</td>
+
+      <td align="center">✅</td>
+
+    </tr>
+
+    <tr>
+
+      <td><strong>Document Vault, Camera PDF Scanner &amp; TOTP 2FA</strong> (44 Templates + Expiry Alerts)</td>
+
+      <td align="center">Password Vault Only</td>
+
+      <td align="center">✅ Full Vault + Scanner</td>
+
+    </tr>
+
+    <tr>
+
+      <td><strong>Email Client (IMAP/SMTP) &amp; Gmail Takeout (<code>.mbox</code>) Import</strong></td>
+
+      <td align="center">—</td>
+
+      <td align="center">✅</td>
+
+    </tr>
+
+    <tr>
+
+      <td><strong>Project Management</strong> (Kanban, WBS, Gantt, EVM, Budgets &amp; Jira/Trello Import)</td>
+
+      <td align="center">—</td>
+
+      <td align="center">✅</td>
+
+    </tr>
+
+    <tr>
+
+      <td><strong>Private File Manager (Zero-BLOB) &amp; Branded URL Shortener</strong></td>
+
+      <td align="center">—</td>
+
+      <td align="center">✅</td>
+
+    </tr>
+
+    <tr>
+
+      <td><strong>Online Meeting Booking (Calendly Alt) &amp; Special Days Tab</strong></td>
+
+      <td align="center">—</td>
+
+      <td align="center">✅</td>
+
+    </tr>
+
+    <tr>
+
+      <td><strong>Global Notification Center, Smart Math Notes &amp; IF/THEN Automation</strong></td>
+
+      <td align="center">—</td>
+
+      <td align="center">✅</td>
+
+    </tr>
+
+    <tr>
+
+      <td><strong>2FA Login, JWT Session Revocation, Offline Recovery Key &amp; Dual Backups</strong></td>
+
+      <td align="center">Local Offline</td>
+
+      <td align="center">✅</td>
+
+    </tr>
+
+    <tr>
+
+      <td><strong>Get Started</strong></td>
+
+      <td align="center"><a href="https://github.com/worldmohammad/savely-os/releases/latest"><strong>⬇️ Download Free</strong></a></td>
+
+      <td align="center"><a href="https://digitalyar.company/product/savely-personal-information-management-system/"><strong>🖥️ Get Web Edition</strong></a></td>
+
+    </tr>
+
+  </tbody>
+
+</table>
 
 
 
@@ -246,7 +350,7 @@ Need multi-device access, server-side power, and advanced privacy? The **Self-Ho
 
 - 🌐 **Website:** [digitalyar.company](https://digitalyar.company/)
 
-- 🖥️ **Self-Hosted Edition:** [Savely Personal Information Management System](https://digitalyar.company/product/savely-personal-information-management-system/)
+- 🖥️ **Self-Hosted Web Edition:** [Savely OS Product Page](https://digitalyar.company/product/savely-personal-information-management-system/)
 
 - 📧 **Email:** info@digitalyar.company
 
@@ -256,6 +360,6 @@ Need multi-device access, server-side power, and advanced privacy? The **Self-Ho
 
 <div align="center">
 
-  <small>© 2026 Savely OS — Developed by DigitalYar</small>
+  <small>© 2026 Savely OS — DigitalYar Team</small>
 
 </div>
